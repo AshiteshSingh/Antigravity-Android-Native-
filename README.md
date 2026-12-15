@@ -2,7 +2,7 @@
 
 Run the official **Google Antigravity** Android app (`com.google.android.apps.antigravity`) natively on **rooted `arm64` Android devices** (ColorOS, OxygenOS, OneUI, HyperOS, Pixel/AOSP, LineageOS, etc.) without needing the Android Virtualization Framework (AVF) Linux Terminal VM.
 
-> *"With the help of Antigravity and Gemini 4 Hydrogen, I was able to bypass the VM error and successfully run the Antigravity natively on my device without any AVF or anything."* — Ashitesh
+> *"With the help of Antigravity, I was able to bypass the Antigravity VM error for the official Antigravity APK."* — Ashitesh
 
 ---
 
@@ -86,6 +86,6 @@ This produces a verified, debug-signed `./agyhook.apk` (with keystore stored loc
 
 ## Credits & License
 
-- Built with **Google Antigravity** and **Gemini 4 Hydrogen**.
+- Built with **Google Antigravity**.
 - Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE).
 - **Disclaimer:** This repository contains only the open-source Xposed hook module and Termux/root helper scripts. No proprietary Google APKs or binaries are included. Use at your own risk.
