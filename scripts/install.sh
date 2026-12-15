@@ -75,6 +75,6 @@ fi
 "
 
 echo "[6/6] Done!"
-echo "  1. Enable AgyHook in LSPosed for com.google.android.apps.antigravity."
+echo "  1. Ensure Zygisk + Vector (or LSPosed) is loaded, then enable AgyHook for com.google.android.apps.antigravity."
 echo "  2. Grant Superuser to Google Antigravity in KernelSU / Magisk."
 echo "  3. Launch Google Antigravity from your home screen."
