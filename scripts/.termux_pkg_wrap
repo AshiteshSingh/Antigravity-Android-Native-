@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/bash
+TOOL="$(basename "$0")"
+TERMUX_UID=$(stat -c %u /data/data/com.termux/files/home)
+CMD=$(printf "%q " "/data/data/com.termux/files/usr/bin/$TOOL" "$@")
+exec su "$TERMUX_UID" -c "export HOME=/data/data/com.termux/files/home PREFIX=/data/data/com.termux/files/usr TMPDIR=/data/data/com.termux/files/usr/tmp PATH=/data/data/com.termux/files/usr/bin:/system/bin LD_LIBRARY_PATH=/data/data/com.termux/files/usr/lib; exec $CMD"

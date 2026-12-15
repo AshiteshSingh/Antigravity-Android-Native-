@@ -1,0 +1,14 @@
+# Build outputs & signing keys
+/build/
+/agyhook.apk
+/agyhook.apk.idsig
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.dex
+*.class
+
+# Local logs / editor / OS junk
+*.log
+.DS_Store
